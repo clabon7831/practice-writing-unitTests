@@ -1,0 +1,24 @@
+{
+  "name": "practice-writing-unittests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clabon7831/practice-writing-unitTests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/clabon7831/practice-writing-unitTests/issues"
+  },
+  "homepage": "https://github.com/clabon7831/practice-writing-unitTests#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
